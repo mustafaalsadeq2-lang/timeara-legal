@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Timeara – Legal</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0D0D0F;
+      color: #E0D5C5;
+      line-height: 1.7;
+    }
+    header {
+      background: #161619;
+      border-bottom: 1px solid #2a2a2e;
+      padding: 24px 0;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 28px;
+      color: #C8A96E;
+      letter-spacing: 1px;
+    }
+    header p {
+      font-size: 13px;
+      color: #888;
+      margin-top: 4px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      padding: 16px;
+      background: #161619;
+      border-bottom: 1px solid #2a2a2e;
+    }
+    nav a {
+      color: #C8A96E;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 8px 20px;
+      border-radius: 20px;
+      border: 1px solid #C8A96E33;
+      transition: all 0.2s;
+    }
+    nav a:hover, nav a.active {
+      background: #C8A96E;
+      color: #0D0D0F;
+    }
+    .container {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 24px 80px;
+    }
+    .section { display: none; }
+    .section.active { display: block; }
+    h2 {
+      font-size: 26px;
+      color: #C8A96E;
+      margin-bottom: 8px;
+    }
+    .updated {
+      font-size: 12px;
+      color: #666;
+      margin-bottom: 32px;
+    }
+    h3 {
+      font-size: 16px;
+      color: #C8A96E;
+      margin: 28px 0 8px;
+      font-weight: 600;
+    }
+    p { font-size: 15px; color: #B0A898; margin-bottom: 12px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { font-size: 15px; color: #B0A898; margin-bottom: 6px; }
+    a { color: #C8A96E; }
+    .card {
+      background: #161619;
+      border: 1px solid #2a2a2e;
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .contact-box {
+      background: #1E1E23;
+      border: 1px solid #C8A96E33;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 32px;
+      text-align: center;
+    }
+    .contact-box p { color: #888; font-size: 14px; }
+    .contact-box a { color: #C8A96E; font-weight: 600; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>⏳ Timeara</h1>
+  <p>Time Tracker for Life</p>
+</header>
+
+<nav>
+  <a href="#" class="active" onclick="show('privacy', this)">Privacy Policy</a>
+  <a href="#" onclick="show('terms', this)">Terms of Service</a>
+</nav>
+
+<div class="container">
+
+  <!-- PRIVACY POLICY -->
+  <div id="privacy" class="section active">
+    <h2>Privacy Policy</h2>
+    <p class="updated">Last updated: March 13, 2026</p>
+
+    <div class="card">
+      <h3>1. Introduction</h3>
+      <p>Timeara ("we", "our", or "the app") is a personal time-tracking app built by Mustafa AlSadeq. We are committed to protecting your privacy. This policy explains what data we collect, how we use it, and your rights.</p>
+    </div>
+
+    <div class="card">
+      <h3>2. Data We Collect</h3>
+      <p>Timeara stores all your data <strong>locally on your device</strong> using Hive (an offline database). We do not collect, transmit, or store any personal data on external servers.</p>
+      <p>The following data is stored only on your device:</p>
+      <ul>
+        <li>Item names, dates, categories, and notes you enter</li>
+        <li>App preferences and settings</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>3. In-App Purchases</h3>
+      <p>Timeara offers optional Premium subscriptions via Apple's In-App Purchase system (RevenueCat). Payment processing is handled entirely by Apple. We do not collect or store your payment information.</p>
+    </div>
+
+    <div class="card">
+      <h3>4. Notifications</h3>
+      <p>If you enable Yearly Reminders, the app schedules local notifications on your device. No data is sent to any server as part of this feature.</p>
+    </div>
+
+    <div class="card">
+      <h3>5. Third-Party Services</h3>
+      <p>We use the following third-party services:</p>
+      <ul>
+        <li><strong>RevenueCat</strong> – subscription management. Their privacy policy: <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a></li>
+        <li><strong>Apple App Store</strong> – app distribution and purchases.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>6. Children's Privacy</h3>
+      <p>Timeara is not directed at children under 13. We do not knowingly collect data from children under 13.</p>
+    </div>
+
+    <div class="card">
+      <h3>7. Changes to This Policy</h3>
+      <p>We may update this Privacy Policy from time to time. We will notify users of any significant changes by updating the date at the top of this page.</p>
+    </div>
+
+    <div class="contact-box">
+      <p>Questions about our privacy practices?</p>
+      <a href="mailto:mustafaalsadeq2@gmail.com">mustafaalsadeq2@gmail.com</a>
+    </div>
+  </div>
+
+  <!-- TERMS OF SERVICE -->
+  <div id="terms" class="section">
+    <h2>Terms of Service</h2>
+    <p class="updated">Last updated: March 13, 2026</p>
+
+    <div class="card">
+      <h3>1. Acceptance of Terms</h3>
+      <p>By downloading or using Timeara, you agree to be bound by these Terms of Service. If you do not agree, please do not use the app.</p>
+    </div>
+
+    <div class="card">
+      <h3>2. Use of the App</h3>
+      <p>Timeara is licensed to you for personal, non-commercial use. You may not:</p>
+      <ul>
+        <li>Reverse engineer, decompile, or modify the app</li>
+        <li>Use the app for any unlawful purpose</li>
+        <li>Attempt to extract the source code</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>3. Subscriptions & Billing</h3>
+      <p>Timeara offers a free tier and optional Premium subscriptions:</p>
+      <ul>
+        <li><strong>Monthly:</strong> billed monthly via Apple</li>
+        <li><strong>Annual:</strong> billed yearly via Apple</li>
+      </ul>
+      <p>Subscriptions automatically renew unless cancelled at least 24 hours before the renewal date. You can manage or cancel subscriptions in your Apple ID settings.</p>
+    </div>
+
+    <div class="card">
+      <h3>4. Refunds</h3>
+      <p>All purchases are processed by Apple. Refund requests must be submitted directly to Apple through their standard refund process.</p>
+    </div>
+
+    <div class="card">
+      <h3>5. Data & Backup</h3>
+      <p>All app data is stored locally on your device. We are not responsible for data loss resulting from device failure, app deletion, or operating system issues. We recommend backing up your device regularly via iCloud or iTunes.</p>
+    </div>
+
+    <div class="card">
+      <h3>6. Disclaimer of Warranties</h3>
+      <p>Timeara is provided "as is" without warranties of any kind. We do not guarantee that the app will be error-free or uninterrupted.</p>
+    </div>
+
+    <div class="card">
+      <h3>7. Limitation of Liability</h3>
+      <p>To the maximum extent permitted by law, Mustafa AlSadeq shall not be liable for any indirect, incidental, or consequential damages arising from your use of the app.</p>
+    </div>
+
+    <div class="card">
+      <h3>8. Changes to Terms</h3>
+      <p>We reserve the right to modify these terms at any time. Continued use of the app after changes constitutes acceptance of the new terms.</p>
+    </div>
+
+    <div class="card">
+      <h3>9. Governing Law</h3>
+      <p>These terms are governed by applicable laws. Any disputes will be resolved in accordance with those laws.</p>
+    </div>
+
+    <div class="contact-box">
+      <p>Questions about our Terms of Service?</p>
+      <a href="mailto:mustafaalsadeq2@gmail.com">mustafaalsadeq2@gmail.com</a>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  function show(id, el) {
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    el.classList.add('active');
+    event.preventDefault();
+  }
+</script>
+
+</body>
+</html>
