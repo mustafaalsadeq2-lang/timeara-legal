@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تيميرا – القانونية</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #111111;
+      color: #d6c9b0;
+      direction: rtl;
+      text-align: right;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      background-color: #181818;
+      border-bottom: 1px solid #2a2a2a;
+      padding: 28px 20px 22px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #e8c97a;
+      letter-spacing: 0.02em;
+    }
+
+    header h1 span.emoji {
+      margin-left: 10px;
+    }
+
+    header p.subtitle {
+      font-size: 0.9rem;
+      color: #8a7d68;
+      margin-top: 6px;
+      font-weight: 400;
+    }
+
+    /* Nav */
+    nav {
+      background-color: #181818;
+      border-bottom: 1px solid #2a2a2a;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      padding: 16px 20px;
+    }
+
+    nav a {
+      display: inline-block;
+      padding: 10px 24px;
+      border-radius: 999px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: #c4b08a;
+      border: 1.5px solid #3a3020;
+      background-color: transparent;
+      transition: background-color 0.2s, color 0.2s;
+      cursor: pointer;
+    }
+
+    nav a.active,
+    nav a:hover {
+      background-color: #e8c97a;
+      color: #1a1208;
+      border-color: #e8c97a;
+    }
+
+    /* Main content */
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 44px 24px 60px;
+    }
+
+    .section {
+      display: none;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: #e8c97a;
+      margin-bottom: 8px;
+    }
+
+    .section-date {
+      font-size: 0.82rem;
+      color: #6b6050;
+      margin-bottom: 32px;
+      font-weight: 400;
+    }
+
+    /* Cards */
+    .card {
+      background-color: #1c1c1c;
+      border: 1px solid #2a2a2a;
+      border-radius: 16px;
+      padding: 28px 30px;
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #e8c97a;
+      margin-bottom: 14px;
+    }
+
+    .card p {
+      font-size: 0.93rem;
+      color: #c0b09a;
+      margin-bottom: 10px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+    }
+
+    .card ul li {
+      font-size: 0.93rem;
+      color: #c0b09a;
+      padding: 5px 0 5px 0;
+      padding-right: 18px;
+      position: relative;
+    }
+
+    .card ul li::before {
+      content: '•';
+      color: #e8c97a;
+      position: absolute;
+      right: 0;
+      top: 5px;
+    }
+
+    .card a {
+      color: #e8c97a;
+      text-decoration: none;
+    }
+
+    .card a:hover {
+      text-decoration: underline;
+    }
+
+    strong {
+      color: #d6c9b0;
+      font-weight: 700;
+    }
+
+    /* Contact email */
+    .contact-note {
+      font-size: 0.85rem;
+      color: #7a6e5e;
+      text-align: center;
+      margin-top: 36px;
+    }
+
+    .contact-note a {
+      color: #e8c97a;
+      text-decoration: none;
+    }
+
+    .contact-note a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 0.78rem;
+      color: #4a4030;
+      border-top: 1px solid #1e1e1e;
+    }
+
+    @media (max-width: 540px) {
+      .section-title {
+        font-size: 1.4rem;
+      }
+
+      .card {
+        padding: 22px 18px;
+      }
+
+      nav a {
+        padding: 9px 16px;
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1><span class="emoji">⏳</span> تيميرا</h1>
+    <p class="subtitle">مُتتبِّع الوقت للحياة</p>
+  </header>
+
+  <nav>
+    <a href="#" class="active" onclick="show('privacy', this)">سياسة الخصوصية</a>
+    <a href="#" onclick="show('terms', this)">شروط الاستخدام</a>
+  </nav>
+
+  <main>
+
+    <!-- Privacy Policy Section -->
+    <div id="privacy" class="section active">
+      <h1 class="section-title">سياسة الخصوصية</h1>
+      <p class="section-date">آخر تحديث: ١٣ مارس ٢٠٢٦</p>
+
+      <div class="card">
+        <h2>١. المقدمة</h2>
+        <p>تيميرا ("نحن"، "تطبيقنا") هو تطبيق شخصي لتتبع الوقت، طوّره مصطفى الصادق. نحن ملتزمون بحماية خصوصيتك. توضّح هذه السياسة البيانات التي نجمعها، وكيفية استخدامها، وحقوقك المتعلقة بها.</p>
+      </div>
+
+      <div class="card">
+        <h2>٢. البيانات التي نجمعها</h2>
+        <p>يحفظ تيميرا جميع بياناتك <strong>محلياً على جهازك</strong> باستخدام Hive (قاعدة بيانات دون اتصال بالإنترنت). لا نجمع أي بيانات شخصية، ولا ننقلها، ولا نحفظها على خوادم خارجية.</p>
+        <p>البيانات التالية تُخزَّن على جهازك فقط:</p>
+        <ul>
+          <li>أسماء العناصر والتواريخ والفئات والملاحظات التي تُدخلها</li>
+          <li>تفضيلات التطبيق وإعداداته</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>٣. المشتريات داخل التطبيق</h2>
+        <p>يتيح تيميرا اشتراكات بريميوم اختيارية عبر نظام الشراء داخل التطبيق من Apple (بالتعاون مع RevenueCat). تتولى Apple معالجة الدفع بالكامل. لا نجمع معلومات الدفع ولا نحفظها.</p>
+      </div>
+
+      <div class="card">
+        <h2>٤. الإشعارات</h2>
+        <p>إذا فعّلت خاصية التذكيرات السنوية، يُجدول التطبيق إشعارات محلية على جهازك. لا تُرسَل أي بيانات إلى أي خادم في إطار هذه الخاصية.</p>
+      </div>
+
+      <div class="card">
+        <h2>٥. خدمات الطرف الثالث</h2>
+        <p>نستخدم الخدمات التالية من طرف ثالث:</p>
+        <ul>
+          <li><strong>RevenueCat</strong> – إدارة الاشتراكات. سياسة خصوصيتهم: <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a></li>
+          <li><strong>Apple App Store</strong> – توزيع التطبيق ومعالجة المشتريات</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>٦. خصوصية الأطفال</h2>
+        <p>لا يستهدف تيميرا الأطفال دون سن الثالثة عشرة. لا نجمع بيانات من الأطفال دون هذا السن بشكل متعمّد.</p>
+      </div>
+
+      <div class="card">
+        <h2>٧. التعديلات على هذه السياسة</h2>
+        <p>قد نُحدِّث سياسة الخصوصية هذه من حين لآخر. سنُبلّغ المستخدمين بأي تغييرات جوهرية من خلال تحديث التاريخ في أعلى هذه الصفحة.</p>
+      </div>
+
+      <p class="contact-note">هل لديك استفسار حول ممارسات الخصوصية؟ <a href="mailto:mustafaalsadeq2@gmail.com">mustafaalsadeq2@gmail.com</a></p>
+    </div>
+
+    <!-- Terms of Service Section -->
+    <div id="terms" class="section">
+      <h1 class="section-title">شروط الاستخدام</h1>
+      <p class="section-date">آخر تحديث: ١٣ مارس ٢٠٢٦</p>
+
+      <div class="card">
+        <h2>١. القبول بالشروط</h2>
+        <p>بتنزيل تيميرا أو استخدامه، فإنك توافق على الالتزام بشروط الاستخدام هذه. إذا كنت لا توافق عليها، يُرجى عدم استخدام التطبيق.</p>
+      </div>
+
+      <div class="card">
+        <h2>٢. استخدام التطبيق</h2>
+        <p>يُمنح لك ترخيص باستخدام تيميرا للأغراض الشخصية غير التجارية. لا يحق لك:</p>
+        <ul>
+          <li>إجراء هندسة عكسية أو فك تشفير أو تعديل التطبيق</li>
+          <li>استخدام التطبيق لأي غرض غير مشروع</li>
+          <li>محاولة استخراج الكود المصدري</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>٣. الاشتراكات والفوترة</h2>
+        <p>يوفّر تيميرا مستوى مجانياً واشتراكات بريميوم اختيارية:</p>
+        <ul>
+          <li><strong>شهري:</strong> يُفوتَر شهرياً عبر Apple</li>
+          <li><strong>سنوي:</strong> يُفوتَر سنوياً عبر Apple</li>
+        </ul>
+        <p>تتجدد الاشتراكات تلقائياً ما لم يتم إلغاؤها قبل ٢٤ ساعة على الأقل من تاريخ التجديد. يمكنك إدارة الاشتراكات أو إلغاؤها من إعدادات Apple ID الخاصة بك.</p>
+      </div>
+
+      <div class="card">
+        <h2>٤. الاسترداد</h2>
+        <p>تعالج Apple جميع عمليات الشراء. يجب تقديم طلبات استرداد المبالغ مباشرة إلى Apple من خلال إجراء الاسترداد المعتاد لديها.</p>
+      </div>
+
+      <div class="card">
+        <h2>٥. البيانات والنسخ الاحتياطي</h2>
+        <p>تُخزَّن جميع بيانات التطبيق محلياً على جهازك. لسنا مسؤولين عن أي فقدان للبيانات ناجم عن عطل الجهاز، أو حذف التطبيق، أو مشكلات نظام التشغيل. نوصي بعمل نسخ احتياطية منتظمة لجهازك عبر iCloud أو iTunes.</p>
+      </div>
+
+      <div class="card">
+        <h2>٦. إخلاء مسؤولية الضمانات</h2>
+        <p>يُقدَّم تيميرا "كما هو" دون أي ضمانات من أي نوع. لا نضمن أن التطبيق سيكون خالياً من الأخطاء أو متاحاً دون انقطاع.</p>
+      </div>
+
+      <div class="card">
+        <h2>٧. حدود المسؤولية</h2>
+        <p>إلى أقصى حد يسمح به القانون، لن يكون مصطفى الصادق مسؤولاً عن أي أضرار غير مباشرة أو عرضية أو تبعية ناجمة عن استخدامك للتطبيق.</p>
+      </div>
+
+      <div class="card">
+        <h2>٨. التعديلات على الشروط</h2>
+        <p>نحتفظ بالحق في تعديل هذه الشروط في أي وقت. استمرارك في استخدام التطبيق بعد إجراء التغييرات يُعدّ قبولاً للشروط الجديدة.</p>
+      </div>
+
+      <div class="card">
+        <h2>٩. القانون الحاكم</h2>
+        <p>تخضع هذه الشروط للقوانين المعمول بها. وسيتم حل أي نزاعات وفقاً لتلك القوانين.</p>
+      </div>
+
+      <p class="contact-note">هل لديك استفسار حول شروط الاستخدام؟ <a href="mailto:mustafaalsadeq2@gmail.com">mustafaalsadeq2@gmail.com</a></p>
+    </div>
+
+  </main>
+
+  <footer>
+    © ٢٠٢٦ تيميرا – مصطفى الصادق. جميع الحقوق محفوظة.
+  </footer>
+
+  <script>
+    function show(id, el) {
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+      document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      el.classList.add('active');
+      event.preventDefault();
+    }
+  </script>
+
+</body>
+</html>
