@@ -113,7 +113,7 @@
   <!-- PRIVACY POLICY -->
   <div id="privacy" class="section active">
     <h2>Privacy Policy</h2>
-    <p class="updated">Last updated: March 13, 2026</p>
+    <p class="updated">Last updated: August 18, 2026</p>
 
     <div class="card">
       <h3>1. Introduction</h3>
@@ -122,7 +122,7 @@
 
     <div class="card">
       <h3>2. Data We Collect</h3>
-      <p>Timeara stores all your data <strong>locally on your device</strong> using Hive (an offline database). We do not collect, transmit, or store any personal data on external servers.</p>
+      <p>Timeara stores most of your data <strong>locally on your device</strong> using Hive (an offline database). We do not collect, transmit, or store personal data on external servers, except when you choose to use Smart Add as described in Section 5 below.</p>
       <p>The following data is stored only on your device:</p>
       <ul>
         <li>Item names, dates, categories, and notes you enter</li>
@@ -137,25 +137,40 @@
 
     <div class="card">
       <h3>4. Notifications</h3>
-      <p>If you enable Yearly Reminders, the app schedules local notifications on your device. No data is sent to any server as part of this feature.</p>
+      <p>If you enable Yearly Reminders or other reminder types, the app schedules local notifications on your device. No data is sent to any server as part of the notifications feature.</p>
     </div>
 
     <div class="card">
-      <h3>5. Third-Party Services</h3>
+      <h3>5. Smart Add / AI Processing</h3>
+      <p>Smart Add is an optional feature that lets you create new items by typing or speaking. <strong>It is entirely optional</strong> — all other Timeara features work without it.</p>
+      <p><strong>What happens when you use Smart Add:</strong></p>
+      <ul>
+        <li>The text you type, or the text transcript produced from your voice input, is sent over HTTPS to Timeara's backend server.</li>
+        <li>Timeara's backend sends that text to the <strong>OpenAI API</strong> so the AI can understand your input and return structured details such as title, date, category, and reminder information.</li>
+        <li>Timeara's backend does not intentionally persist your Smart Add text after the request is processed.</li>
+        <li>Raw microphone audio is <strong>not</strong> sent to Timeara's backend. Speech recognition is handled by your device's built-in speech services. Only the resulting text transcript is transmitted to Timeara's Smart Add service.</li>
+        <li>OpenAI may process submitted text according to their applicable API data usage policies. See <a href="https://openai.com/policies/api-data-usage-policies" target="_blank">OpenAI API Data Usage Policies</a>.</li>
+      </ul>
+      <p>If you prefer not to send any text to external services, simply do not use the Smart Add feature. All manual entry remains fully local.</p>
+    </div>
+
+    <div class="card">
+      <h3>6. Third-Party Services</h3>
       <p>We use the following third-party services:</p>
       <ul>
         <li><strong>RevenueCat</strong> – subscription management. Their privacy policy: <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a></li>
         <li><strong>Apple App Store</strong> – app distribution and purchases.</li>
+        <li><strong>OpenAI</strong> – used only when Smart Add is invoked, to process the submitted text and return structured event information. Their API data policy: <a href="https://openai.com/policies/api-data-usage-policies" target="_blank">openai.com/policies/api-data-usage-policies</a></li>
       </ul>
     </div>
 
     <div class="card">
-      <h3>6. Children's Privacy</h3>
+      <h3>7. Children's Privacy</h3>
       <p>Timeara is not directed at children under 13. We do not knowingly collect data from children under 13.</p>
     </div>
 
     <div class="card">
-      <h3>7. Changes to This Policy</h3>
+      <h3>8. Changes to This Policy</h3>
       <p>We may update this Privacy Policy from time to time. We will notify users of any significant changes by updating the date at the top of this page.</p>
     </div>
 
@@ -168,7 +183,7 @@
   <!-- TERMS OF SERVICE -->
   <div id="terms" class="section">
     <h2>Terms of Service</h2>
-    <p class="updated">Last updated: March 13, 2026</p>
+    <p class="updated">Last updated: August 18, 2026</p>
 
     <div class="card">
       <h3>1. Acceptance of Terms</h3>
@@ -202,7 +217,7 @@
 
     <div class="card">
       <h3>5. Data & Backup</h3>
-      <p>All app data is stored locally on your device. We are not responsible for data loss resulting from device failure, app deletion, or operating system issues. We recommend backing up your device regularly via iCloud or iTunes.</p>
+      <p>Most app data is stored locally on your device. If you use the optional Smart Add feature, the text you submit is processed externally as described in our Privacy Policy. We are not responsible for data loss resulting from device failure, app deletion, or operating system issues. We recommend backing up your device regularly via iCloud or iTunes.</p>
     </div>
 
     <div class="card">
